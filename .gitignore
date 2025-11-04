@@ -1,0 +1,47 @@
+# Environment variables (contains API keys - NEVER commit!)
+.env
+
+# SQLite cache database
+contact_cache.db
+contact_cache.db-journal
+
+# Exported contacts directory
+exported_contacts/
+
+# Log files
+contact_finder.log
+*.log
+
+# Exported JSON files
+all_contacts_*.json
+*_with_contacts.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
